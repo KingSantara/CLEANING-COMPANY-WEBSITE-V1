@@ -1,4 +1,4 @@
-# LOtins Cleaning Company - Social media dashboard with theme switcher solution
+# LOtins Cleaning Company
  
 
 ## Table of contents
