@@ -1,0 +1,153 @@
+:root {
+    --body-bg: hsl(0, 0%, 100%);
+    --primary-color: hsl(287, 100%, 30%);
+    --secondary-color: hsl(205, 100%, 38%);
+    --tertiary-color: hsl(149, 100%, 25%);
+    --second-color:hsl(204, 79%, 56%);
+    --prime-text1: hsl(228, 12%, 44%);
+    --sec-text2: hsl(230, 17%, 14%);
+    --card-bg: hsl(229, 73%, 94%);
+    --toggle-bg: hsl(142, 100%, 38%);
+    --toggle: hsl(287, 28%, 26%);
+    --hover: hsl(204, 79%, 56%);
+    --logo: hsl(142, 100%, 38%);
+    --rate: rgb(255, 174, 0);
+    --emplo: brown;
+    --header: linear-gradient(to bottom right, blue, pink);
+}
+
+
+
+/*   IMAGE SLIDER */
+
+/* .slider {
+      position: relative;
+      width: 300px;
+      height: 200px;
+      overflow: hidden;
+      border-radius: 10px;
+    }
+
+    .slides {
+      display: flex;
+      transition: transform 0.4s ease-in-out;
+    }
+
+    .slides img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .buttons {
+      position: absolute;
+      top: 50%;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      transform: translateY(-50%);
+    }
+
+    button {
+      background: rgba(0,0,0,0.5);
+      border: none;
+      color: white;
+      font-size: 18px;
+      padding: 8px 12px;
+      cursor: pointer;
+    }
+
+    /* Pagination dots 
+    .dots {
+      position: absolute;
+      bottom: 10px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      margin: 0 4px;
+      background: rgba(255,255,255,0.5);
+      border-radius: 50%;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .dot.active {
+      background: white;
+    } */
+
+
+
+
+
+
+
+/* HAMBURGER MENU */
+
+/* body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: #333;
+  color: white;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+}
+
+.hamburger {
+  display: none; /* hidden on PC 
+  font-size: 28px;
+  cursor: pointer;
+} */
+
+/* ✅ Breakpoint */
+/* @media (max-width: 768px) {
+  .nav-links {
+    display: none;            hide links by default on mobile 
+    flex-direction: column;   stack links vertically 
+    background: #444;
+    position: absolute;
+    top: 60px; /* just below header 
+    right: 0;
+    width: 200px;
+    padding: 10px;
+  }
+
+  .nav-links a {
+    padding: 10px;
+    color: white;
+  }
+
+  .nav-links a:hover {
+    background: #555;
+  }
+
+  .hamburger {
+    display: block; /* show hamburger on mobile 
+  }
+ */
+  /* Show menu when active */
+  /* .nav-links.active {
+    display: flex;
+  }
+}
+ */
+

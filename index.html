@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Lotins Cleaning</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+<link rel="stylesheet" href="dist/style.css">
+<script defer src="dist/script.js"></script>
+  
+
+</head>
+<body class="main-content">
+  
+    <header class="header container">
+      <div class="first-grid">
+        <div class="logo">
+            <img src="images/landing page/logo.jpeg" alt="Lotins cleaning company logo" width="75px" height="75px">
+        </div>
+      </div>
+      <div class="second-grid">
+        <!-- <input type="radio"> -->
+         <div class="hamburger" id="hamburger"><i class="fa-solid fa-bars"></i></div>
+        <div class="controls" id="nav-links">
+          <div class="control control1 active-btn" data-id="home">Home</div>
+          <div class="control control2" data-id="services">Services</div>
+          <div class="control control3" data-id="about">About Us</div>
+          <div class="control control4" data-id="contact">Contact</div>
+        </div>
+      </div>
+      <div class="thrird-grid">
+        <fieldset>
+          <legend>Dark mode</legend>
+            <div class="toggle-container check-toggle">
+          
+              <div class="toggle-wrapper">
+                <div><i class="fa-regular fa-moon"></i></div>
+                <div><i class="fa-solid fa-sun"></i></div>
+                <label for="dark-toggle" class="first-toggle">
+                  <input type="checkbox" name="mt-toggle1" id="dark-toggle">
+                  <div class="toggle"></div>
+                </label>
+                <!-- <label for="light-toggle"></label>
+                <input type="checkbox" name="mt-toggle2" id="light-toggle"> -->
+                
+                  
+              </div>
+            </div> 
+        </fieldset>    
+      </div>
+    </header>
+  <main>
+    <section class="section sec1 active" id="home">
+    
+      <div class="slider">
+        <div class="slides">
+          <div class="slide slide1">
+             <img src="images/landing page/image slide1.jpg" alt="a picture of a lady cleaning">
+             <div class="caption"><span class="imgtext"><h1> Bringing Peace of Mind <br>With Every  <span class="clean">  Clean.</span></h1></span><span class="slide-text"><h3>Your trusted partner for Professional, reliable, and affordable <br>cleaning solutions. Here in L'Otins Cleaning Company we <br>deliver spotless results for homes, offices and commercial <br>spaces with care and precision.</h3> </span></div>
+             <div class="caption-mediaserve">
+                <i class="fa-brands fa-linkedin"></i>
+                <a href="https://www.facebook.com/share/1BgrNvp1BN/" target="_blank"><i class="fa-brands fa-facebook"></i></a> 
+                
+                <i class="fa-brands fa-square-x-twitter"></i>
+                <i class="fa-brands fa-square-instagram"></i>
+             </div>
+           </div>
+           <div class="slide slide2">
+              <img src="images/landing page/image slide alt.jpg" alt="a picture of a lady carrying soap,detergents and sanitary towels">
+              <div class="caption"><span class="imgtext"><h1>Professional Cleaning <br>Services Provider.</h1></span><span class="slide-text"><h3>We provide top-notch residential, janitorial and commercial <br>cleaning services tailored to your needs.Trusted trained <br>and always on time. Let us make your space shine! </h3></span></div>
+           </div>
+           <div class="slide slide3">
+              <img src="images/landing page/toilet supply.png" alt="A picture of soap detergents and serviettes">
+              <div class="caption capt3"><span class="imgtext"><h1>Supply Of Toiletries.</h1></span><span class="slide-text"><h3>We supply high quality tissue papers, kitchen towels and <br>serviettes.</h3></span></div>
+           </div>
+           <div class="slide slide3">
+              <img src="images/landing page/image slide2.jpg" alt="A picture of soap detergents and serviettes">
+              <div class="caption capt3"><span class="imgtext"><h1>Supply Of Soap And <br>Detergents.</h1></span><span class="slide-text"><h3>We supply high quality soap and detergents with very <br>excotic sweet scents that will leave your home smelling fresh</h3></span></div>
+           </div>
+           <div class="slide slide4">
+              <img src="images/landing page/scaffold1.jpg" alt="A picture of builders using scaffolding materials for safety purposes">
+              <div class="captio"><span class="imgtext"><h1>Your <span class="cap-safety">Partner</span> In Site <br><span class="cap-safety">Safety</span> </h1></span><span class="slide-text"><h3>We really care about your safety in site that is why we have made  <br>rentals of scaffolding materials, trappers and props easier for you. <br>Hire our durable and strong scaffolding materials, trappers and <br>props for safety at the site and to save time during construction.</h3></span></div>
+           </div>
+        </div>
+          
+          <!--  <img src="images/landing page/image slide4.jpg" alt="a picture of builders using scaffolding materials in a construction site"> -->
+        
+        <div class="buttons">
+          <button id="next" class="forward"><i class="fa-solid fa-chevron-right"></i></button>
+          <button id="prev" class="back"><i class="fa-solid fa-chevron-left"></i></button>
+        </div>
+        <div class="dots">
+        </div>
+      </div>
+      <div class="des"><img src="images/landing page/TITLE LTNS 2.png" alt=""></div>
+      <div class="brands">
+        
+        <div class="brandcap"><p><span class="brandtext"><h2>Trusted By Leading Brands And Learning Institutions</h2></span></p></div>
+        <div class="brand reveal">
+          <img src="images/landing page/client1.jpg" alt="an image of onjiko high school budge" height="30px" width="30px">
+          <img src="images/landing page/client alt.jpg" alt="logo of the kenya power">
+          <img src="images/landing page/client3.jpg" alt="an image of kenya school of law budge">
+          <img src="images/landing page/client4.jpg" alt="">
+          <img src="images/landing page/client5.jpg" alt="a logo of KenGen">
+          <img src="images/landing page/client6.jpg" alt="a logo of Didsil capital">
+        </div>
+        
+      </div>
+      <div class="choose-us">
+        <div class="attributes-text">
+          <span class="opt-us reveal"><h5>Why choose us----</h5></span>
+          <div class="att-text">
+            <div class="att-text-grid1">
+                <h1 class="reveal">Why Choose Our Exceptional Cleaning Services ?</h1>
+              <h3 class="reveal">We believe in the power of attention to detail. Our cleaners are meticulous in there work, leaving no cranny untouched. We take pride in our ability to solve any problems arising during work.</h3>
+              <div class="rate reveal">
+                <div class="rate-icon"><i class="fa-regular fa-star"></i></div>
+                <div class="rate-text"><h2>Top-Rated cleaning services </h2>
+                  <h3 class="reveal">This Service is dedicated to the upkeep and cleanliness of commercial spaces such us offices, Office premises, industries, Homes etc....
+                  </h3>
+                </div>
+                  
+              </div>
+            </div>
+            <div class="att-text-grid2 reveal">
+              <div class="att-textimg"><img src="images/landing page/conf lady.jpg" alt="a woman holding a cleaning brush"></div>
+            </div>
+            
+            
+          </div>
+          <div class="reveal">
+             <h2>Why commercial Spaces Trust Us </h2>
+          </div>
+         
+        </div>
+        <div class="attributes reveal">
+          <div class="attr-icons"><i class="fa-solid fa-leaf"></i><h4>Eco-Friendly</h4></div>
+          <div class="attr-icons"><i class="fa-solid fa-clock-rotate-left"></i><h4>On Time Services</h4></div>
+          <div class="attr-icons"><div class="verified"><img src="images/landing page/verified icon.png" alt="a verified logo png" height="30px" width="30px"></div><h4>Verified Staff</h4></div>
+          <div class="attr-icons"><i class="fa-solid fa-people-group"></i><h4>Professional Team</h4></div>
+        </div>
+        <div class="attribute-grids">
+          <div class="grid1">
+            <div class="sub-grid1 reveal"><img src="images/landing page/conf 3.png" alt="an image of a person cleaning a carpet"> </div>
+            <div class="sub-grid2 reveal"><span class="expi">9+</span> <span class="expiri">YEARS</span></div>
+            <div class="sub-grid3 reveal"><img src="images/landing page/conf 2.jpeg" alt="an image of a man cleaning a commercial premises"></div>
+            <div class="sub-grid4 reveal"><img src="images/landing page/conf 1.jpeg" alt="a man carrying a bucket full of cleaning materials"></div>
+          </div>
+          <div class="grid2">
+            <div class="attributes-exp">
+              <div class="spotless">
+                <h2>A <span class="attr-abbr reveal">SPOTLESS </span>DIFFERENCE </h2><h4><span class="spot reveal">We make cleaning simple. Whether it's your home or workplace, our friendly team arrives on time, uses safe products and leaves your place sparkling. No hidden fees just reliable services and happy customers.
+                </h4></span>
+              </div>
+              <div class="att-icon">
+                <!-- <div class="attribute-icon">
+                  <i class="fa-solid fa-ranking-star"></i>
+                  <i class="fa-solid fa-business-time"></i>
+                 <i class="fa-solid fa-business-time"></i>
+                  <i class="fa-solid fa-broom"></i>
+                </div> -->
+                <div class="insured-cont">
+                  <div class="insured1 reveal"><div class="star"><i class="fa-solid fa-ranking-star"></i></div><div><h4>Fully insured and background-checked cleaners</h4><h5>Professional, reliable and secure services from people you can trust.</h5></div></div>
+                  <div class="insured2 reveal"><div class="time"><i class="fa-solid fa-business-time"></i></div><div><h4>Flexible scheduling that fits your life</h4><h5>Book when it works best for you: Morning events or weekends.</h5></div></div>
+                  <div class="insured3 reveal"><div class="jug"><i class="fa-solid fa-jug-detergent"></i></div><div><h4>Eco-Friendly products, safe for kids and pets</h4><h5>We use non-toxic cleaning products that are gentle and effective. </h5></div></div>
+                  <div class="insured4 reveal"><div class="broom"><i class="fa-solid fa-broom"></i></div><div><h4>100% satisfaction guarantee</h4><h5>If your not happy we will make it right.</h5></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+             
+      </div>
+      <div class="employee-care reveal">
+        <div class="employee-grids">
+          <div class="employee-grid1">
+              <div class="emplo-grid"><img src="images/landing page/advert.jpg" alt="a girl carrying a bucket of cleaning materials" height="240px" width="350px"></div>
+
+          </div>
+          <div class="employee-grid2 reveal">
+            <h1>Enjoy A Clean & Sparkling Space With Our Expert Cleaning Services</h1>
+            <h3>Let our team of expert cleaners at sparkle clean redefine your space with personalized cleaning services and contemporary solutions that elevate its freshness and appeal. As you embark on this journey to a cleaner enviromnent, our Eco-Friendly products offer a sanctuary of cleanliness and revitalization.
+            </h3>
+
+          </div>
+        </div>
+      </div>
+      <div class="service-intro reveal">
+        <div class="service-intro-grids">
+          <div class="resident-intro-grid1">
+            <img src="images/landing page/emp 7.jpeg" alt="a woman scrubing the floor">
+             <div class="service-intro-text"><span class="intro-head">Residential Cleaning</span>Enjoy a clean home with our comprehensive residential cleaning services.</div>
+          </div>
+          <div class="move-intro-grid2">
+            <img src="images/landing page/move in 5.jpg" alt="a picture of a happy family who have just moved in a new home">
+            <div class="service-intro-text"><span class="intro-head">Move In/ Move Out Cleaning</span>Make your move stress-free with our move in/ move out cleaning services. We ensure your new home is ready for you to settle peacefully for your peace of mind.</div>
+          </div>
+           
+          <div class="deep-intro-grid3">
+            <img src="images/landing page/fumigate 3.jpg" alt="a worker fumigating a sofer set">
+            <div class="service-intro-text"><span class="intro-head">Deep Cleaning</span>Our deep cleaning services are perfect for those times when your space needs a thorough top-to-bottom cleaning</div>
+          </div>
+          <div class="Eco-Friendly-intro-grid4 reveal">
+            <img src="images/landing page/lotins emp 2.jpeg" alt="lotins cleaning employee">
+             <div class="service-intro-text"><span class="intro-head">Eco-Friendly cleaning</span>Commited to protecting both your health and the enviromnent, our Eco-Friendly cleaning services use none-toxic biodegradable cleaning products enjoy a clean office or enviromnent without compromising on safety or sustainability.</div>
+          </div>
+           
+          <div class="commercial-intro-grid5 reveal">
+            <img src="images/landing page/commercial 3.jpg" alt="a man cleaning a commercial space">
+            <div class="service-intro-text"><span class="intro-head">Commercial Cleaning</span>Create a pristine and Professional environment for your business with our commercial cleaning services...</div>
+          </div>
+        </div>
+      </div>
+      <div class="view-more">
+        <div class="more" data-id="services">View more</div>
+      </div>
+     <footer>
+        <div class="footer-wrapper">
+          <div class="foot-over">
+            <div class="footer-location">
+              <div class="footer-location-kenya">
+                <h2>HEAD OFFICE-KENYA</h2><h3>Our Offices are at East Africa Breweries ltd <br> behind Garden City Mall Trio Complex. <br> 0712132271, 0748121765 <br> info@lotinscleaning.co.ke</h3>
+              </div>
+              <div class="footer-location-Uganda">
+                <h2>UGANDA OFFICE</h2><h3>Along Kampala-Malaba Highway<br> Opposite to junction to Tororo Town<br> +256 782886808 / +256 757976090 <br>+256 787584662 <br> info@lotinscleaning.co.ke</h3>
+              </div>
+            </div>
+           
+            <div class="footer-controls">
+              <div class="footer-control0"><h1>Menu</h1></div>
+              <div class="footer-control1" data-id="home">Home</div>
+              <div class="footer-control2" data-id="services">Services</div>
+              <div class="footer-control3" data-id="about">About Us</div>
+              <div class="footer-control4" data-id="contact">Contact Us</div>
+            </div>
+
+            <div class="foot-socials">
+                <h1>Social Media </h1>
+              <div class="foot-mediaserve">
+                <i class="fa-brands fa-linkedin"></i>
+                <a href="https://www.facebook.com/share/1BgrNvp1BN/" target="_blank"><i class="fa-brands fa-facebook"></i></a> 
+                
+                <i class="fa-brands fa-square-x-twitter"></i>
+                <i class="fa-brands fa-square-instagram"></i>
+              </div>
+            </div>
+           
+          </div>
+          <div class="foot-under"></div>
+          
+        </div>
+      </footer>
+    </section>
+    <section class="section sec2" id="services">
+      
+      <div class="service-landing">
+        <img src="images/services providel/design 3.png" alt="">
+        <div class="service-bg">
+          <div class="social-mediaserve">
+            <i class="fa-brands fa-linkedin"></i>
+            <a href="https://www.facebook.com/share/1BgrNvp1BN/" target="_blank"><i class="fa-brands fa-facebook"></i></a> 
+            
+            <i class="fa-brands fa-square-x-twitter"></i>
+            <img src="images/services providel/insta icon.png" alt="instagram icon">
+          </div>
+          <div class="emp7"><img src="images/services providel/emp 7.jpg" alt="a woman mopping the floor"></div>
+          <img src="images/services providel/lotins emp 3.png" alt="">
+          <div class="service-bgtext">Professional Cleaning <br>Service For Your <br> <span class="bgtext">Commercial Space <br> And Offices</span></div>
+        </div>
+      </div>
+      
+      <div class="services-offered reveal">
+        <div class="services-offered-grids">
+          <div class="services-offered-grid1">
+            <div class="services-offered-subgrids">
+              <div class="services-offered-subgrid1 reveal">
+                <img src="images/services providel/emp 2.jpg" alt="a man cleaning the floor">
+              </div>
+              <div class="services-offered-subgrid2 reveal">
+                
+                <img src="images/services providel/comercial.jpg" alt="a man washing the floor with a cleaning machine">
+              </div>
+              <div class="services-offered-subgrid3">
+                
+              </div>
+              <div class="services-offered-subgrid4 reveal">
+                <img src="images/services providel/emp 3.jpg" alt="a man washing the floor with a cleaning machine">
+              </div>
+            </div>
+          </div>
+          <div class="services-offered-grid2">
+            <div class="services-offered-text reveal"><span class="services-offered-span reveal"><h1>Commercial Cleaning Services</h1> <br></span> Keep your workplace spotless, Professional and inviting with our top-tier commercial cleaning services. We go beyond surface shine our team ensures every corner, desk, and common are is sanitized and ready to impress. Whether it's a daily upkeep or deep cleaning, we deliver reliability, attention to detail and a healthier enviromnent for your staff and clients. A clean business isn't just about appearance, it's about productivity, and trust. Let us handle the dirt so you can focus on growing your success. </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="services-offered3 reveal">
+        <div class="services-offered3-grids">
+          <div class="services-offered3-grid1">
+            <div class="services-offered3-subgrids reveal">
+              <div class="services-offered3-subgrid1 reveal">
+                <img src="images/services providel/toiletries 1.jpg" alt="a woman cleaning the floor">
+              </div>
+              <div class="services-offered3-subgrid2 reveal">
+                
+                <img src="images/services providel/toiletries 2.jpg" alt="a woman wiping a coffee table">
+              </div>
+              <div class="services-offered3-subgrid3 reveal">
+                
+              </div>
+              <div class="services-offered3-subgrid4 reveal">
+                <img src="images/services providel/detergents 3.jpg" alt="a woman cleaning the floor">
+              </div>
+              <div class="services-offered3-subgrid5 reveal">
+                <img src="images/services providel/detergents 4.jpg" alt="a woman cleaning the floor">
+              </div>
+              <div class="services-offered3-subgrid6 reveal">
+                <!-- <img src="images/services providel/emp 7.jpg" alt="a woman cleaning the floor"> -->
+              </div>
+             <div class="services-offered3-subgrid7 reveal">
+              <img src="images/services providel/toiletries 4.jpg" alt="">
+             </div>
+             <div class="services-offered3-subgrid8 reveal">
+              <img src="images/services providel/detergents 2.jpg" alt="">
+             </div>
+             <div class="services-offered3-subgrid9 reveal">
+              <img src="images/services providel/detergents 1.jpg" alt="">
+             </div>
+             <div class="services-offered3-subgrid10 reveal"></div>
+            </div>
+          </div>
+          <div class="services-offered3-grid2 reveal">
+            <div class="services-offered3-text"><span class="services-offered3-span reveal"><h1>Supply Of ToiletrieS, Soap And Detergents And General Supply Of Items i.e Cereals, School Uniforms etc.....</h1> <br></span> Turn your </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="services-offered2 reveal">
+        <div class="services-offered2-grids reveal">
+          <div class="services-offered2-grid1">
+            <div class="services-offered2-subgrids">
+              <div class="services-offered2-subgrid1 reveal">
+                <img src="images/services providel/emp 8.jpg" alt="a woman cleaning the floor">
+              </div>
+              <div class="services-offered2-subgrid2 reveal">
+                
+                <img src="images/services providel/lotins.jpg" alt="a woman wiping a coffee table">
+              </div>
+              <div class="services-offered2-subgrid3 reveal">
+                
+              </div>
+              <div class="services-offered2-subgrid4 reveal">
+                <img src="images/services providel/emp 7.jpg" alt="a woman cleaning the floor">
+              </div>
+            </div>
+          </div>
+          <div class="services-offered2-grid2">
+            <div class="services-offered2-text reveal"><span class="services-offered2-span reveal"><h1>Residential Cleaning Services</h1> <br></span> Turn your home into the fresh, relaxing space you deserve with our residential cleaning services. From sparkling kitchens to dust-free living rooms and spotless bathrooms, we take care of the chores so you can enjoy more time with family, friends, or just yourself. Our team uses safe, effective methods to leave every room looking and feeling brand new. Because a clean home isn’t a luxury it’s peace of mind.</div>
+          </div>
+        </div>
+
+      </div>
+      <div class="services-offered2 reveal">
+        <div class="services-offered2-grids">
+          <div class="services-offered2-grid1">
+            <div class="services-offered2-subgrids reveal">
+              <div class="services-offered2-subgrid1 reveal">
+                <img src="images/services providel/janitorial 3.jpg" alt="a man cleaning the floor">
+              </div>
+              <div class="services-offered2-subgrid2 reveal">
+                
+                <img src="images/services providel/janitorial 2.jpg" alt="a man cleaning the floor">
+              </div>
+              <div class="services-offered2-subgrid3 reveal">
+                
+              </div>
+              <div class="services-offered2-subgrid4 reveal">
+                <img src="images/services providel/janitorial.jpg" alt="a man cleaning the floor">
+              </div>
+            </div>
+          </div>
+          <div class="services-offered2-grid2">
+            <div class="services-offered2-text reveal"><span class="services-offered2-span reveal"><h1>Janitorial Cleaning Services</h1> <br></span> Our janitorial cleaning services are built to keep your facilities running smoothly, day after day. From dusting and trash removal to floor care and restroom sanitation, we provide consistent, reliable upkeep that creates a clean, safe, and welcoming environment. With flexible schedules tailored to your needs, our trained team makes sure your space is always spotless and ready for business. Professional care you can trust—because first impressions last. </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="services-offered2">
+        <div class="services-offered2-grids reveal">
+          <div class="services-offered2-grid1">
+            <div class="services-offered2-subgrids reveal">
+              <div class="services-offered2-subgrid1 reveal">
+                <img src="images/services providel/scaff emp 4.jpeg" alt="a man cleaning the floor">
+              </div>
+              <div class="services-offered2-subgrid2 reveal">
+                
+                <img src="images/services providel/scaff 1.jpg" alt="a man cleaning the floor">
+              </div>
+              <div class="services-offered2-subgrid3">
+                
+              </div>
+              <div class="services-offered2-subgrid4 reveal">
+                <img src="images/services providel/scaff 2.jpg" alt="a man cleaning the floor">
+              </div>
+            </div>
+          </div>
+          <div class="services-offered2-grid2">
+            <div class="services-offered2-text reveal"><span class="services-offered2-span reveal"><h1>Rentals Of Scaffolding Materials, Props And Trappers</h1> <br></span> Turn your construction site into a move-in ready space with our expert post-construction cleaning services. Dust, debris, and leftover mess don’t stand a chance against our detail-driven team. We handle everything from fine dust removal to scrubbing down surfaces, leaving your property spotless, safe, and ready to shine. Whether it's a newly built office, home, or commercial property, we transform rough edges into polished results—so you can showcase your project at its very best.</div>
+          </div>
+        </div>
+
+      </div>
+      <div class="services-offered2">
+        <div class="services-offered2-grids reveal">
+          <div class="services-offered2-grid1">
+            <div class="services-offered2-subgrids">
+              <div class="services-offered2-subgrid1 reveal">
+                <img src="images/services providel/post construction.jpg" alt="a man cleaning the floor">
+              </div>
+              <div class="services-offered2-subgrid2 reveal">
+                
+                <img src="images/services providel/post construction 3.jpg" alt="a man cleaning the floor">
+              </div>
+              <div class="services-offered2-subgrid3">
+                
+              </div>
+              <div class="services-offered2-subgrid4 reveal">
+                <img src="images/services providel/post construction 2.jpg" alt="a man cleaning the floor">
+              </div>
+            </div>
+          </div>
+          <div class="services-offered2-grid2">
+            <div class="services-offered2-text reveal"><span class="services-offered2-span reveal"><h1>Post Construction Cleaning Services</h1> <br></span> Turn your construction site into a move-in ready space with our expert post-construction cleaning services. Dust, debris, and leftover mess don’t stand a chance against our detail-driven team. We handle everything from fine dust removal to scrubbing down surfaces, leaving your property spotless, safe, and ready to shine. Whether it's a newly built office, home, or commercial property, we transform rough edges into polished results—so you can showcase your project at its very best.</div>
+          </div>
+        </div>
+
+      </div>
+      <div class="services-offered2">
+        <div class="services-offered2-grids reveal">
+          <div class="services-offered2-grid1">
+            <div class="services-offered2-subgrids">
+              <div class="services-offered2-subgrid1 reveal">
+                <img src="images/services providel/office 1.jpg" alt="a man cleaning the floor">
+              </div>
+              <div class="services-offered2-subgrid2 reveal">
+                
+                <img src="images/services providel/office 2.jpg" alt="a man washing the floor with a cleaning machine">
+              </div>
+              <div class="services-offered2-subgrid3 reveal">
+                
+              </div>
+              <div class="services-offered2-subgrid4 reveal">
+                <img src="images/services providel/office 3.jpeg" alt="a woman wiping a desktop monitor">
+              </div>
+            </div>
+          </div>
+          <div class="services-offered2-grid2">
+            <div class="services-offered2-text reveal"><span class="services-offered2-span reveal"><h1>Office cleaning Services</h1> <br></span> A clean office is a productive office and that's exactly what we deliver. Our office cleaning services keep your workspace sparkling, organized, and welcoming, creating the perfect environment for focus and success. From dust-free desks to sanitized meeting rooms, we handle the details that make a big difference. Count on us for dependable cleaning that boosts employee morale, impresses visitors, and maintains a healthier workplace every single day. </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="services-offered2">
+        <div class="services-offered2-grids reveal">
+          <div class="services-offered2-grid1">
+            <div class="services-offered2-subgrids">
+              <div class="services-offered2-subgrid1 reveal">
+                
+                <img src="images/services providel/fumigate 1.jpg" alt="a man fumigating in a kitchen">
+              </div>
+              <div class="services-offered2-subgrid2 reveal">
+                
+                <img src="images/services providel/fumigate 2.jpg" alt="an image of pests extramination">
+              </div>
+              <div class="services-offered2-subgrid3">
+                
+              </div>
+              <div class="services-offered2-subgrid4 reveal">
+                <img src="images/services providel/fumigate 3.jpg" alt="a man fumigating a sofa">
+              </div>
+            </div>
+          </div>
+          <div class="services-offered2-grid2">
+            <div class="services-offered2-text reveal"><span class="services-offered2-span reveal"><h1>Fumigation Services</h1> <br></span>Protect your space from unwanted pests with our professional fumigation services. We don't just chase bugs away—we eliminate them at the source, creating a safer, cleaner, and pest-free environment for your home or business. Our expert team uses safe, effective methods to target termites, cockroaches, bedbugs, rodents, and more, ensuring long-lasting protection and peace of mind. Say goodbye to infestations and hello to comfort, safety, and confidence in every corner. </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="services-offered2">
+        <div class="services-offered2-grids reveal">
+          <div class="services-offered2-grid1">
+            <div class="services-offered2-subgrids">
+              <div class="services-offered2-subgrid1 reveal">
+                <img src="images/services providel/move in 1.jpg" alt="a man cleaning the floor">
+              </div>
+              <div class="services-offered2-subgrid2 reveal">
+                
+                <img src="images/services providel/move in 2.jpg" alt="a man washing the floor with a cleaning machine">
+              </div>
+              <div class="services-offered2-subgrid3 reveal">
+                
+              </div>
+              <div class="services-offered2-subgrid4 reveal">
+                <img src="images/services providel/move in 3.jpg" alt="a man washing the floor with a cleaning machine">
+              </div>
+            </div>
+          </div>
+          <div class="services-offered2-grid2">
+            <div class="services-offered2-text reveal"><span class="services-offered2-span reveal"><h1>Move In / Out Cleaning Services</h1> <br></span>Moving is stressful enough leave the scrubbing to us. Our move in/out cleaning service is designed to give you a spotless fresh start or ensure you leave behind a sparkling impression. From kitchens and bathrooms to baseboards and hidden corners, we tackle every detail so your old place feels brand-new and your new home is move-in ready. Whether you're a tenant, landlord, or homeowner, we deliver the deep clean that makes transitions seamless, stress-free, and shining. </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="services-offered2">
+        <div class="services-offered2-grids reveal">
+          <div class="services-offered2-grid1">
+            <div class="services-offered2-subgrids">
+              <div class="services-offered2-subgrid1 reveal">
+                <img src="images/services providel/party 3.jpg" alt="a man cleaning the floor">
+              </div>
+              <div class="services-offered2-subgrid2 reveal">
+                
+                <img src="images/services providel/party 2.jpg" alt="a man washing the floor with a cleaning machine">
+              </div>
+              <div class="services-offered2-subgrid3 reveal">
+                
+              </div>
+              <div class="services-offered2-subgrid4 reveal">
+                <img src="images/services providel/party.jpg" alt="a man washing the floor with a cleaning machine">
+              </div>
+            </div>
+          </div>
+          <div class="services-offered2-grid2">
+            <div class="services-offered2-text reveal"><span class="services-offered2-span reveal"><h1>After Party Cleaning Services</h1> <br></span> Turn the chaos of last night into a fresh start today with our after-party cleaning services. From spilled drinks and sticky floors to overflowing trash and scattered décor, we handle it all quickly and discreetly. Our team restores order, sparkle, and freshness so you don't have to lift a finger. Whether it's a small gathering or a big bash, we will make sure your space looks better than it did before the party started.</div>
+          </div>
+        </div>
+
+      </div>
+      
+      <footer>
+        <div class="footer-wrapper">
+          <div class="foot-over">
+            <div class="footer-location">
+              <div class="footer-location-kenya">
+                <h2>HEAD OFFICE-KENYA</h2><h3>Our Offices are at East Africa Breweries ltd <br> behind Garden City Mall Trio Complex. <br> 0712132271, 0748121765 <br> info@lotinscleaning.co.ke</h3>
+              </div>
+              <div class="footer-location-Uganda">
+                <h2>UGANDA OFFICE</h2><h3>Along Kampala-Malaba Highway<br> Opposite to junction to Tororo Town<br> +256 782886808 / +256 757976090 <br>+256 787584662 <br> info@lotinscleaning.co.ke</h3>
+              </div>
+            </div>
+           
+            <div class="footer-controls">
+              <div class="footer-control0" data-id="home"><h1>Menu</h1></div>
+              <div class="footer-control1" data-id="home">Home</div>
+              <div class="footer-control2" data-id="services">Services</div>
+              <div class="footer-control3" data-id="about">About Us</div>
+              <div class="footer-control4" data-id="contact">Contact Us</div>
+            </div>
+
+            <div class="foot-socials">
+                <h1>Social Media </h1>
+              <div class="foot-mediaserve">
+                <i class="fa-brands fa-linkedin"></i>
+                <a href="https://www.facebook.com/share/1BgrNvp1BN/" target="_blank"><i class="fa-brands fa-facebook"></i></a> 
+                
+                <i class="fa-brands fa-square-x-twitter"></i>
+                <i class="fa-brands fa-square-instagram"></i>
+              </div>
+            </div>
+           
+          </div>
+          <div class="foot-under"></div>
+          
+        </div>
+      </footer>
+    </section>
+    <section class="section sec3" id="about"></section>
+    <section class="section sec4" id="contact"></section>
+    
+  </main>
+  
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- IMAGE SLIDE -->
+
+
+<!-- 
+
+ <div class="slider">
+    <div class="slides">
+      <img src="https://picsum.photos/id/1015/300/200" alt="1">
+      <img src="https://picsum.photos/id/1016/300/200" alt="2">
+      <img src="https://picsum.photos/id/1018/300/200" alt="3">
+    </div>
+    <div class="buttons">
+      <button id="prev">⟨</button>
+      <button id="next">⟩</button>
+    </div>
+    <div class="dots"></div>
+  </div> -->
+
+
+
+
+
+
+
+
+
+
+  <!-- BREAKPOINT HAMBURGER MENU -->
+<!-- 
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Nav</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">MyWebsite</div>
+     -->
+    <!-- One nav, used for both PC & mobile -->
+    <!-- <nav class="nav-links" id="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </nav>
+ -->
+    <!-- Hamburger -->
+    <!-- <div class="hamburger" id="hamburger">☰</div>
+  </header>
+
+  <script src="script.js"></script>
+</body>
+</html>
+ -->

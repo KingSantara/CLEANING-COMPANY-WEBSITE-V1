@@ -1,0 +1,77 @@
+@use "sass:map";
+
+$breakpoint-up: (
+    'smaller': '390px',
+    'small': '642px',
+    'medium': '1010px',
+    'large': '1200px',
+    'xlarge': '1440px',
+);
+
+$breakpoint-down: (
+    'small': '643px',
+    'medium': '1025px',
+    'large': '1208px',
+    'xlarge': '1445px',
+);
+
+@mixin breakpoint($size) {
+    @media (max-width: map.get($breakpoint-up, $size)) {
+      @content;
+    }
+  
+}
+
+@mixin breakpoint-down($size) {
+    @media (max-width: map.get($breakpoint-down, $size)) {
+      @content;
+    }
+  
+}
+
+
+ /* TABLET BREAKPOINT */
+      /* @include breakpoint(medium) {
+           .slider {
+             position: relative;
+            width: 100%;
+            height: rem(650);
+            overflow: hidden;
+            border-radius: 10px;
+           }
+           
+             .buttons {
+                position: absolute;
+                top: 90%;
+                left: 62%;
+            }
+               
+            .back {
+                transform: translateX(rem(-370));
+            }
+
+            button {
+                font-size: rem(35);
+                padding: rem(20);
+            }
+            .slides {
+                display: flex;
+                transition: all 0.4s ease-in-out;
+                .slide {
+                    position: relative;
+                    width: 100%;
+                    height: rem(650);
+                    overflow: none;
+                    img {
+                        width: rem(768);
+                        height: rem(650);
+                        object-fit: cover;
+                        filter: brightness(0.6);
+                
+                    }
+                }
+            }
+    
+       
+        }  */
+

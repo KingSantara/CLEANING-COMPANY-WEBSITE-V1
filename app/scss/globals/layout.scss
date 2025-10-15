@@ -1,0 +1,227 @@
+@use '../util' as *;
+
+
+
+/* STYLE HEADER */
+
+header {
+   position: fixed;
+   top: -2%;
+   left: 0;
+   width: 95%;
+   z-index: 1000;
+
+}
+
+.header{
+    height: rem(85);
+    border-radius: rem(15);
+    background: linear-gradient(to bottom right, blue, pink);
+    margin: rem(25) rem(22);
+    color: whitesmoke;
+    display: grid;
+    grid-template-columns: 4fr 4fr 1fr;
+    @include breakpoint(medium) {
+      width: 94%;
+    }
+    @include breakpoint(small) {
+      width: 90%;
+    }
+     .first-grid{
+        background-color: rgba(255, 0, 0, 0);
+
+     }
+     .second-grid{
+         background-color: rgba(255, 0, 0, 0);
+         transition: all 0.5s ease-in-out;
+     }
+     .thrird-grid{
+        background-color: rgba(255, 0, 0, 0);
+        padding: rem(10) rem(10);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+      
+        
+   }
+
+   /*PHONE BREAKPOINT */
+
+   @include breakpoint(small) {
+      display: grid;
+       grid-template-columns: 3fr 5fr 1fr;
+        
+                        
+         .logo {
+            background-color: rgba(46, 226, 43, 0);
+            width: rem(70);
+            height: rem(70);
+            position: absolute;
+            top: rem(3);
+            left: rem(40);
+            img {
+               width: rem(79);
+               height: rem(79);
+               border-radius: rem(50);
+            }
+         }
+         
+         .second-grid{
+            background-color: rgba(255, 0, 0, 0);
+            transition: all 0.5s ease-in-out;
+        }
+         
+        
+      
+      /*CONTROLS */
+      .controls{
+         position: absolute;
+         top: 50%;
+         left: 45%;
+         display:flex;
+         flex-flow: column nowrap;
+         justify-content: center;
+         align-items: center;
+         justify-content: space-around;
+         align-items: flex-end;
+         word-spacing: rem(5);
+         font-size: large;
+         background-color: var(--body-bg);
+         margin: rem(20) rem(10) rem(10) rem(20);
+         height: rem(200);
+         width: rem(160);
+         border-radius: rem(20);
+         padding: rem(20);
+         display: none;
+         transition: all 0.5s ease-in-out;
+         animation: dropdown 0.3s ease-in-out top;
+
+         @keyframes dropdown {
+            0% {
+               transform: scaleY();
+            }
+            80%{
+               transform: scaleY(1.2);
+            }
+            100%{
+               transform: scaleY(1);
+            }
+         }
+         
+            .control{
+            padding: rem(7) rem(25);
+            border-radius: rem(50);
+            white-space: nowrap;
+            color: var(--sec-text2);
+            border-top:solid var(--prime-text1);
+         }
+
+            .control:hover{
+            background-color: none;
+            cursor: pointer;
+            transition: all 0.5s ease-in-out;
+            font-size: large;
+         } 
+         
+
+      }
+
+      .hamburger {
+         display: block;
+      }
+
+        .active {
+         display: block;
+         transition: all 0.4s ease-in-out;
+      } 
+      
+   } 
+}
+
+/*CONTROLS */
+   .controls{
+      color: var(--sec-text2);
+      display:flex;
+      flex-flow: row nowrap;
+      justify-content: center;
+      align-items: center;
+      justify-content: space-around;
+      word-spacing: rem(5);
+      font-size: large;
+      background-color: none;
+      margin: rem(20) rem(10) rem(10) rem(20);
+      height: rem(40);
+      padding: rem(20);
+      transition: all 0.5s ease-in-out;
+      .control{
+      padding: rem(7) rem(25);
+      border-radius: rem(50);
+      white-space: nowrap;
+
+      
+      
+      }
+      .control:hover{
+         background-color: none;
+         cursor: pointer;
+         transition: all 0.5s ease-in-out;
+         font-size: x-large;
+      } 
+      
+      .active-btn {
+         background-color: var(--hover);
+         cursor: pointer;
+         transition: all 0.5s ease-in-out;
+      
+      }
+
+
+
+   @include breakpoint(medium) {
+      font-size: small;
+      
+      .control{
+      padding: rem(5) rem(10);
+      border-radius: rem(50);
+    }
+
+      .control:hover{
+         background-color: none;
+         cursor: pointer;
+         transition: all 0.5s ease-in-out;
+         font-size: small;
+      } 
+     
+   }
+
+   
+  
+}
+   
+
+
+
+.logo {
+   background-color: rgba(46, 226, 43, 0);
+   width: rem(70);
+   height: rem(70);
+   position: absolute;
+   top: rem(3);
+   left: rem(70);
+   img {
+      width: rem(79);
+      height: rem(79);
+      border-radius: rem(50);
+   }
+}
+
+
+.hamburger {
+   position: absolute;
+   top: 35%;
+   left: 65%;
+   font-size: x-large;
+   cursor: pointer;
+   display: none;
+}

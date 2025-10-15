@@ -1,0 +1,284 @@
+@use '../util' as *;
+
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+
+
+html {
+    font-size: 100%;
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+.main-content {
+    position: relative;
+}
+ body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-inter);
+    font-weight: 600;
+    
+}
+
+section {
+    width: 100%;
+    min-height: 100vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+   /*  background-color: var(--body-bg); */
+
+}
+
+.section {
+    transform: translateY(-100%);
+    transition: all 0.4s ease-in-out;
+}
+
+.sec1 {
+    transform: translateY(0);
+    background-color:  var(--body-bg);
+    display: none;
+}
+
+.sec2 {
+    transform: translateY(0);
+     background-color: var(--body-bg);
+     display: none;
+}
+
+.sec3 {
+    transform: translateY(0);
+     background-color:  var(--body-bg);
+     display: none;
+}
+
+.sec4 {
+    transform: translateY(0);
+    background-color: var(--body-bg);
+    display: none;
+}
+
+.active {
+    display: block;
+}
+
+/* HOME */
+
+.slider {
+    position: relative;
+    width: 100%;
+    height: rem(650);
+    overflow: hidden;
+    border-radius: 10px;
+     @include breakpoint(medium) {
+            position: relative;
+            width: 100%;
+            height: rem(500);
+            overflow: hidden;
+            border-radius: 10px;
+       } 
+    
+
+       .slides {
+         display: flex;
+         transition: all 0.8s ease-in-out;
+            .slide {
+                position: relative;
+                flex: 0 0 100%;
+                width: 100%;
+                height: 100%;
+                 @include breakpoint(smaller) {
+                    .capt3 {
+                        position: absolute;
+                        top: 60%;
+                        left: 40%;
+                    }
+                }
+                
+                img {
+                    width: 100%;
+                    height: rem(650);
+                    object-fit: cover;
+                    filter: brightness(0.8);
+                }
+                @include breakpoint(medium) {
+                    img {
+                        height: rem(500);
+                    }
+                }
+
+               
+            }
+
+            
+
+                       
+        }
+
+         
+    
+
+    .buttons {
+        background-color: rgba(255, 0, 0, 0);
+        width: 100%;
+        padding: 0 rem(30);
+         position: absolute;
+         margin-left: rem(20);
+         top: 60%;
+         left: 0;
+          display: flex;
+        justify-content: space-between;
+        transform: translateY(-150%);
+         @include breakpoint-down(medium) {
+                    top: 70%;
+                    .forward {
+                    position: absolute;
+                    top: 0;
+                    left: 84%;
+                }
+                
+                   
+            } 
+       
+        .forward {
+            position: absolute;
+            top: 0;
+            left: 84%;
+             border-radius: 50%;
+             border: solid whitesmoke;
+        }
+        .back {
+             border-radius: 50%;
+             border: solid whitesmoke;
+        }
+        .forward:hover, .back:hover {
+            background-color: rgba(245, 245, 245, 0.401);
+        }
+        
+           
+        button {
+           
+            border: none;
+            font-size: rem(40);
+            padding: rem(20);
+            background: rgba(0, 0, 0, 0.1);
+            color: whitesmoke;
+            cursor: pointer;
+            @include breakpoint(medium) {
+                font-size: rem(20);
+                padding: 2%;
+                    
+            }
+               
+        }
+
+        
+
+ 
+        
+ 
+         @include breakpoint(small) {
+               margin-left: rem(0);
+                width: 90%;
+                    .forward {
+                    position: absolute;
+                    top: 0;
+                    left: 90%;
+                }
+                button {
+                    font-size: rem(25);
+                    padding: rem(10);
+                }
+        }
+                
+    }  
+
+
+        
+
+
+    
+    
+    .dots {
+        position: absolute;
+        top: 90%;
+        left: 25%;
+        width: 50%;
+        margin: 0 4px;
+        text-align: center;
+       
+    }
+   
+    /* PHONE BREAKPOINT */
+
+        @include breakpoint(small) {
+        
+            position: relative;
+            width: 100%;
+            height: rem(400);
+            overflow: hidden;
+            border-radius: 10px;
+                
+            .slides {
+                display: flex;
+                transition: all 0.4s ease-in-out;
+                .slide {
+                    position: relative;
+                    width: 100%;
+                    height: rem(400);
+                    overflow: none;
+                    img {
+                        width: rem(642);
+                        height: rem(400);
+                        object-fit: cover;
+                        filter: brightness(0.6);
+                
+                    }
+                }
+            }
+    
+       
+    }
+        
+       
+
+        
+}
+
+.dot {
+        display: inline-block;
+        width: rem(10);
+        height: rem(10);
+        border: solid rem(1) whitesmoke;
+        background: rgba(65, 62, 62, 0.593);
+        border-radius: 50%;
+        cursor: pointer;
+        transition: all 0.4s ease-in-out;
+        margin: 0 4px;
+    }
+
+.dot.active {
+    background: whitesmoke;
+}
+
+
+
+ 
+       

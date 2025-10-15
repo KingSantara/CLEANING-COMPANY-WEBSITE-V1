@@ -1,0 +1,155 @@
+@use '../util' as *;
+
+    .toggle {
+        width: rem(21);
+        height: rem(21);
+        border-radius: 50%;
+        background-color: var(--toggle);
+        cursor: pointer;
+        position: absolute;
+        left: rem(47);
+        top: rem(15);
+        transition: all 0.5s ease-in-out;
+    
+        
+    }
+
+:root[data-theme= "dark"] {
+    --primary-color: #010b40;
+    --secondary-color: #3A175B;
+    --tertiary-color: #023337;
+    --second-color:hsl(204, 100%, 22%);
+    --body-bg: hsl(230, 17%, 14%);
+    --card-bg: hsl(228, 28%, 20%);
+    --sec-text2: hsl(230, 22%, 74%);
+    --prime-text1: hsl(0, 0%, 100%);
+    --toggle: hsl(149, 100%, 72%);
+    --toggle-bg: hsl(204, 79%, 56%);
+    --hover: #ac79f2;
+    --logo: hsl(204, 79%, 56%);
+    --rate: rgb(10, 255, 79);
+    --emplo: rgb(202, 10, 255);
+    --header: #0c2a28;
+}
+
+/*SCREEN READER FUNCTION*/
+legend {
+    color: rgba(0, 0, 0, 0);
+    font-size: smaller;
+    white-space: nowrap;
+    font-size: xx-small;
+    font-weight: 50;
+    word-spacing: rem(0.3);
+}
+
+fieldset {
+    border-radius: rem(20);
+    border: solid rgba(0, 0, 0, 0);
+    width: rem(50);
+}
+
+.toggle-container{
+    height: rem(20);
+    width: rem(70);
+    top: rem(13);
+    left: rem(5);
+    background-color: rgba(0, 128, 0, 0);
+    position: relative;
+        .toggle-wrapper {
+            background: none;
+            height: rem(50);
+            width: rem(90);
+            border-radius: rem(50);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: row;
+            transform: translateY(rem(-4));
+            transition: all 0.5s ease-in-out;
+            position: absolute;
+            top: rem(-25);
+            left: rem(0);
+            .first-toggle {
+                width: rem(50);
+                height: rem(25);
+                background: var(--toggle-bg);
+                border-radius: rem(50);
+
+            }
+        }
+        .fa-moon {
+            color: #000;
+            position: absolute;
+            top: rem(17);
+            left: rem(21);
+        }
+        .fa-sun {
+            position: absolute;
+            top: rem(17);
+            left: rem(49);
+        }
+
+    @include breakpoint(small) {
+        width: rem(50);
+        .toggle {
+        width: rem(21);
+        height: rem(21);
+        border-radius: 50%;
+        background-color: var(--toggle);
+        cursor: pointer;
+        position: absolute;
+        left: rem(28);
+        top: rem(10);
+        transition: all 0.5s ease-in-out;
+    
+        
+     }
+        .toggle-wrapper {
+            background: none;
+            height: rem(40);
+            width: rem(50);
+            border-radius: rem(50);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: row;
+            transform: translateY(rem(-4));
+            transition: all 0.5s ease-in-out;
+            position: absolute;
+            top: rem(-25);
+            left: rem(15);
+            .first-toggle {
+                width: rem(50);
+                height: rem(25);
+                background: var(--toggle-bg);
+                border-radius: rem(50);
+
+            }
+        }
+        .fa-moon {
+            color: #000;
+            position: absolute;
+            top: rem(13);
+            left: rem(2);
+        }
+        .fa-sun {
+            position: absolute;
+            top: rem(13);
+            left: rem(28);
+        }
+
+                
+        .check-toggle input:checked ~ .toggle{
+            transform: translateX(rem(-25));
+        }
+    }
+}
+
+input[type=checkbox] {
+    cursor: pointer;
+    display: none;
+}
+
+.check-toggle input:checked ~ .toggle{
+    transform: translateX(rem(-25));
+}
